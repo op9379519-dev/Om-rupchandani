@@ -1,0 +1,11 @@
+{
+  "name": "Promo Shoot Assistant",
+  "description": "Mobile-first production and shoot assistant for Instagram creators and videographers managing client promotional shoots, business checklists, and video shot lists.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
